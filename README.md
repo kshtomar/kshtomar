@@ -54,7 +54,7 @@ Diagnostic vision and clinical LLM pipeline developed during a Mayo Clinic resea
 
 ### Recent Public Activity
 <!-- START_SECTION:activity -->
-- Created branch `feature/pdf-to-latex` in [`kshtomar/Bivio`](https://github.com/kshtomar/Bivio) (2026-12-06)
+- Created branch `ci/pdf-to-latex` in [`kshtomar/Bivio`](https://github.com/kshtomar/Bivio) (2026-12-09)
 - Closed PR [#3 ](https://github.com/kshtomar/Bivio) in [`kshtomar/Bivio`](https://github.com/kshtomar/Bivio) (2026-12-03)
 <!-- END_SECTION:activity -->
 
@@ -77,7 +77,7 @@ Diagnostic vision and clinical LLM pipeline developed during a Mayo Clinic resea
 <div align="center">
 <sub>
 <!-- START_SECTION:updated_at -->
-*Automated profile layers running via GitHub Actions • Last synced: 2026-12-10 13:26 UTC*
+*Automated profile layers running via GitHub Actions • Last synced: 2026-12-11 13:59 UTC*
 <!-- END_SECTION:updated_at -->
 </sub>
 </div>
